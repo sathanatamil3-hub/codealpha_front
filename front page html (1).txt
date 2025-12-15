@@ -1,0 +1,34 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<title>My Portfolio</title>
+<style>
+body{font-family:Arial;margin:0}
+header{background:#333;color:white;padding:20px;text-align:center}
+section{padding:20px}
+.card{background:#f4f4f4;padding:15px;margin:10px;border-radius:10px}
+</style>
+</head>
+<body>
+<header>
+<h1>Sathana</h1>
+<p>Frontend Developer</p>
+</header>
+
+<section>
+<h2>About Me</h2>
+<p>I am a college student learning web development.</p>
+</section>
+
+<section>
+<h2>Projects</h2>
+<div class="card">Image Gallery</div>
+<div class="card">Calculator</div>
+</section>
+
+<section>
+<h2>Contact</h2>
+<p>Email: example@gmail.com</p>
+</section>
+</body>
+</html>
